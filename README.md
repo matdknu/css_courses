@@ -3,7 +3,7 @@
 | Course | University | Instructor | Description | Language |
 |---------------|---------------|---------------|---------------|---------------|
 | [Generative AI in Sociology](https://github.com/cjbarrie/GenAI_Soc2026) | NYU | Christopher Barrie | Graduate seminar covering observing and measuring social material, interventions, simulations, delegated research, and model audits using generative AI | Python |
-| [Computational Social Science Course](https://github.com/cssmodels/ComputationalSocialScienceCourse) | — | — | Computational Social Science course materials | — |
+| [Computational Social Science Course](https://github.com/cssmodels/ComputationalSocialScienceCourse) | UvA | Petter Törnberg  | Computational Social Science course materials | — |
 | [Computational Sociology](https://github.com/cbail/Computational-Sociology) | Duke University | Chris Bail | Graduate course on computational methods for sociology, including class projects and R code examples | R |
 | [AI for Social Science / AI and Society](https://github.com/di-zhou/ai_for_socsci_fall2026) | Rutgers University | Dr. Di Zhou | Two minicourses: Part 1 on AI for Social Science Research (Sep–Oct), Part 2 on AI and Society (Oct–Dec) | R |
 | [Computational Sociology (SOCI 950)](https://github.com/t-davidson/computational-sociology) | Rutgers University | Thomas Davidson | Graduate course covering R, tidyverse, data science for sociology. Uses R for Data Science textbook | R |
