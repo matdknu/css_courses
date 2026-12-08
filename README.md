@@ -1,7 +1,7 @@
 # Courses: Computational Social Science Across The World
 
 | Course | University | Instructor | Description | Language |
-|--------|------------|------------|-------------|----------|
+|---------------|---------------|---------------|---------------|---------------|
 | [Generative AI in Sociology](https://github.com/cjbarrie/GenAI_Soc2026) | NYU | Christopher Barrie | Graduate seminar covering observing and measuring social material, interventions, simulations, delegated research, and model audits using generative AI | Python |
 | [Computational Social Science Course](https://github.com/cssmodels/ComputationalSocialScienceCourse) | — | — | Computational Social Science course materials | — |
 | [Computational Sociology](https://github.com/cbail/Computational-Sociology) | Duke University | Chris Bail | Graduate course on computational methods for sociology, including class projects and R code examples | R |
@@ -9,3 +9,4 @@
 | [Computational Sociology (SOCI 950)](https://github.com/t-davidson/computational-sociology) | Rutgers University | Thomas Davidson | Graduate course covering R, tidyverse, data science for sociology. Uses R for Data Science textbook | R |
 | [Statistical and Computational Models (GOVT 6039)](https://github.com/ddekadt/cornell-govt-6039) | Cornell University | Daniel de Kadt | Graduate methods course: statistical learning, regression, ML, Bayesian computation, text/images/audio/spatial data | R |
 | [AI Agents and Simulations (CS 222)](https://joonspk-research.github.io/cs222-fall24/index.html) | Stanford University | Joon Sung Park | Simulations of human societies using agent-based modeling and generative AI. Covers cognitive architectures, generative agents, validation, ethics, and applications | Python |
+| [SI 710 PhD seminar on Computational Social Science.](https://jurgens.people.si.umich.edu/SI710-CSS/#week-5) | University of Michigan | David Jurgens | The seminar surveys how the theory of the social sciences meets computational methods such as machine learning, natural language processing, network analysis, and simulation. Each week pairs the theory of one discipline or theme with the computational research built on that theory. The disciplines range from linguistics and psychology to economics and anthropology. | -- |
